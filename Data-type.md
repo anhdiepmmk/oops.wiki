@@ -1,4 +1,4 @@
-## Philosophy
+### Philosophy
 > This doesn't make new wheel. Our philosophy is based on javascript (also typescript) we define new `definition language` instead of create new javascript data type
 ### Primitive type
   - Boolean
