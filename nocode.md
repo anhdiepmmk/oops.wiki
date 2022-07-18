@@ -9,7 +9,7 @@
    -  Any
    -  Object
  - Basic type
-   One of them just are data type that override primitive type but add a little validation rules (e.g. Data type `Text` is actually a `String` but it can only be up to 255 length)
+   > One of them just are data type that override primitive type but add a little validation rules (e.g. Data type `Text` is actually a `String` but it can only be up to 255 length)
    - Text
    - Longtext
    - Date
