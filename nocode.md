@@ -1,7 +1,7 @@
-## Nocode engine speficition
+# Nocode engine speficition
 
-### Data type
-- Primitive type
+## Data type
+### Primitive type
   - Boolean
   - String
   - Number
