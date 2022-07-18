@@ -1,6 +1,7 @@
 # Nocode engine speficition
 
 ## Data type
+> This doesn't make new wheel. My philosophi is based on javascript (also typescript) we defined new definition language (you can understand this as configuration)
 ### Primitive type
   - Boolean
   - String
