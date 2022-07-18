@@ -1,5 +1,3 @@
-# Nocode engine speficition
-
 ## Data type
 > This doesn't make new wheel. My philosophy is based on javascript (also typescript) we define new definition language (you can understand this as configuration)
 ### Primitive type
