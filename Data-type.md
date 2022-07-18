@@ -1,5 +1,5 @@
 ## Philosophy
-> This doesn't make new wheel. Our philosophy is based on javascript (also typescript) we define new definition language (you can understand this as configuration)
+> This doesn't make new wheel. Our philosophy is based on javascript (also typescript) we define new `definition language` instead of create new javascript data type
 ### Primitive type
   - Boolean
   - String
