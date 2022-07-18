@@ -20,7 +20,7 @@
   - File
 
 ### User definition type (inspired from Object-oriented programming)
-> User can defined their own data type base on these data types above
+> User can define their own data type base on these data types above
 ```
 {
   "name": "Dog",
